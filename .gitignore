@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+game_state.json1
+game_events.json1
+
+# Virtual environments
+.venv
